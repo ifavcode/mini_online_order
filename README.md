@@ -281,8 +281,4 @@ nohup ./bin/mqproxy -n YOUR_IP:9876 &
   	如果本项目对你有帮助，欢迎star~
   </p>
   <a href="https://github.com/ifavcode">GitHub</a>
-  &nbsp;&middot;&nbsp;
-  <span>🌐 在线体验</span>
-  <a href="https://www.guetzjb.cn/mini-order-front"><strong>前台</strong></a>
-  <a href="https://www.guetzjb.cn/mini-order-front"><strong>后台</strong></a>
 </div>
